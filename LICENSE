@@ -1,0 +1,14 @@
+Copyright © 2026 Reliable Solutions. All rights reserved.
+
+Zept is distributed as try before you buy. You may install it on your
+computers, try it with all its functions, and pass the unchanged download on.
+For continued use you need a licence key. Licence keys are not on sale yet;
+until they are, you may use Zept without one. No other licence is granted: its
+source code is not published, and it may not be changed or sold.
+
+Third-party components are licensed under their own terms; see
+LICENSES.md.
+
+You may change the bundled components under the GNU Lesser General Public
+License, use your own builds of them with this software, and reverse engineer
+them and this software to the extent needed to debug such changes.
