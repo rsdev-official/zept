@@ -1,0 +1,32 @@
+name: Something does not work
+description: Tell us what happened, so that it can be found and repaired.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everybody can read what you write here. Leave out recordings, transcripts, licence keys and provider keys. For anything private, write to support@reliably.software.
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you expect, and what happened?
+      description: With the words of any message Zept showed.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version of Zept
+      description: In Zept under Settings, About.
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Mac model and macOS version
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: The model you used, and the kind of file
+      placeholder: Parakeet, an .m4a of 40 minutes

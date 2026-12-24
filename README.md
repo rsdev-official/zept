@@ -47,8 +47,9 @@ A Mac with Apple silicon and macOS 26. Speech models are downloaded when you
 choose them. Two helpers come from their own pages on GitHub when they are first
 needed: Ollama, for language models on your Mac, and yt-dlp, for links.
 
-Zept is try before you buy: try it with every function first. Licences for
-continued use are not on sale yet.
+Zept is try before you buy: try it with every function first. For continued use,
+[buy a licence](https://www.reliably.software/zept/): €19 once with VAT, for one
+person on up to three computers, with every update of Zept 2.
 
 ## This page
 
