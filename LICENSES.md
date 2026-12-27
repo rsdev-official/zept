@@ -741,8 +741,10 @@ files that Visual Studio's licence terms allow to be passed on with a program
 
 ### NVIDIA CUDA runtime libraries (Windows)
 
-The Windows build of whisper.cpp comes with `cublas`, `cudart` and, where
-present, `nvrtc` and `nvblas`, for computers with an NVIDIA graphics card.
+Zept's installer has none of them. On a computer with an NVIDIA graphics card
+Zept downloads, when the user asks for it, the build of whisper.cpp that comes
+with `cublas`, `cudart`, `nvrtc` and `nvblas`, from whisper.cpp's own release
+page.
 
 This software contains source code provided by NVIDIA Corporation. © NVIDIA
 Corporation. The libraries are distributed unchanged, as the redistributable
