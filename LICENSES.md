@@ -702,6 +702,108 @@ limitations under the License.
 Created by NVIDIA, converted to Core ML by FluidInference and to GGML by the
 ggml authors. Zept downloads the converted model unchanged when the user asks for it.
 
+## CrispASR (speech runner, fetched when asked)
+
+**Upstream:** https://github.com/CrispStrobe/CrispASR
+**Version fetched:** 0.8.61, as its authors built it for macOS and Windows, checked against a known hash
+**License:** MIT License
+
+Runs the Cohere Transcribe models, and on Windows the model that tells speakers
+apart. Its own third-party notices are in the package it comes in.
+
+```
+MIT License
+
+Copyright (c) 2023-2026 The ggml authors
+Copyright (c) 2020-present Silero Team (Silero timestamp postprocessing in src/core/index_echo_windows.h)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## yt-dlp (recordings behind a link, fetched when asked)
+
+**Upstream:** https://github.com/yt-dlp/yt-dlp
+**License:** The Unlicense; its release files hold code of other projects under their own licences, listed at https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt
+
+Zept fetches the program from its own release page when the user opens a
+link, and runs it as a separate program.
+
+## QuickJS-NG (for yt-dlp, fetched when asked)
+
+**Upstream:** https://github.com/quickjs-ng/quickjs
+**Version fetched:** 0.19.0
+
+A small JavaScript engine that yt-dlp needs for YouTube. Fetched from its own
+release page, and run by yt-dlp as a separate program.
+
+```
+The MIT License (MIT)
+
+Copyright (c) 2017-2026 Fabrice Bellard
+Copyright (c) 2017-2024 Charlie Gordon
+Copyright (c) 2023-2026 Ben Noordhuis
+Copyright (c) 2023-2026 Saúl Ibarra Corretgé
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+```
+
+## Cohere Transcribe 2 and 2 Nano (speech models, fetched when asked)
+
+**Upstream:** https://huggingface.co/CohereLabs/cohere-transcribe-2
+**GGML conversion:** https://huggingface.co/cstr/cohere-transcribe-2.0-GGUF, https://huggingface.co/cstr/cohere-transcribe-2.0-nano-GGUF
+**License:** Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0
+
+Created by Cohere, converted and quantised by the author of CrispASR. Zept
+downloads the converted models unchanged.
+
+## NVIDIA Nemotron 3 Diarization (speaker model, fetched when asked)
+
+**Upstream:** https://huggingface.co/nvidia/Nemotron-3-Diarization
+**License:** OpenMDW License Agreement, version 1.1, https://github.com/linux-foundation/open-model-developer-weight-license
+
+Created by NVIDIA. Tells who speaks on Windows; Zept downloads it unchanged.
+
+## Names of medicines (word lists)
+
+**Wikidata:** https://www.wikidata.org, Creative Commons CC0 1.0
+**Rejestr Produktów Leczniczych** (Poland's register of medicines): https://rejestry.ezdrowie.gov.pl, public information of Centrum e-Zdrowia
+**openFDA:** https://open.fda.gov, public domain (CC0 1.0)
+
+`scripts/medicines.py` takes the names from these and nothing else. The lists
+help Zept spell; they are not a source of medical information.
+
 ## whisper.cpp (Windows)
 
 **Upstream:** https://github.com/ggml-org/whisper.cpp
